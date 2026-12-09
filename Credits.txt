@@ -1,0 +1,43 @@
+ELEMENTAL TAMER — CREDITS AND ASSET SOURCES
+
+Game integration, level presentation, gameplay systems, UI wiring, audio integration, and testing are maintained in the Unity project. The game uses third-party art and composed music; this document does not claim those source assets were authored by the student.
+
+EXISTING PROJECT ART PACKS
+The project contains imports named Character_Cactus, Idyllic Fantasy Nature, JKT_Art, LowPoly Environment Pack, RPGPP_LT, Stylized Nature Environment, ToonyTinyPeople, and TextMesh Pro.
+Credit and ownership remain with their respective authors. Keep any applicable licenses and original purchase/download records with the source project. The folder names above identify the existing imports; author identities or license terms not present in the supplied project have not been invented here.
+Menu and victory illustrations are existing project artwork.
+
+NEW AUDIO — CC0 1.0 UNIVERSAL
+License: https://creativecommons.org/publicdomain/zero/1.0/
+
+Fantasy Orchestral Theme — Joth
+Menu/selection music and edited victory excerpt.
+https://opengameart.org/content/fantasy-orchestral-theme
+
+Beautiful Forest [Orchestra] — nene
+Forest music.
+https://opengameart.org/content/beautiful-forest-orchestra
+
+Poison the Sultan with Saltpeter, slower world version — Ragnar Random
+Desert music, from Orchestral and World Music Pack.
+https://opengameart.org/content/orchestral-and-world-music-pack
+
+Winter Wind — wipics
+Mountain music and edited game-over excerpt.
+https://opengameart.org/content/winter-wind
+
+Park Ambiences — Thimras
+Recorded birds and wind, edited into environment loops.
+https://opengameart.org/content/park-ambiences
+
+Impact Sounds, Interface Sounds, and RPG Audio — Kenney
+Footsteps, impacts, menu clicks/ticks, confirmation, and cloth movement.
+https://kenney.nl/assets/impact-sounds
+https://kenney.nl/assets/interface-sounds
+https://kenney.nl/assets/rpg-audio
+
+RPG Sound Pack — artisticdude
+Casting swish and portal/magic sound.
+https://opengameart.org/content/rpg-sound-pack
+
+Audio edits include conservative gain/headroom, edge fades, environment crossfades, and musical excerpts. Full audio source notes are also retained in Documentation/Audio/AudioCredits.txt in the Unity project.

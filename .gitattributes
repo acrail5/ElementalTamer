@@ -1,0 +1,7 @@
+# Preserve the byte-exact Unity release and binary upload chunks on every OS.
+/Build/** -text
+/TemplateData/** -text
+/WebGLChunks/** -text
+/index.html -text
+/Credits.txt -text
+/Readme.txt -text

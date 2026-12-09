@@ -1,0 +1,16 @@
+# Local/editor files do not belong in this compiled browser repository.
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+.env
+.env.*
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+
+_site/
+Build/ElementalTamer.data.unityweb
+Build/ElementalTamer.wasm.unityweb
